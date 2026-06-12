@@ -112,6 +112,14 @@ input[type="checkbox"]{
     margin-top:15px;
     flex-wrap:wrap;
 }
+.footer{
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #e2e8f0;
+    color: #64748b;
+    font-size: 0.9rem;
+}
 @media(max-width:768px){
 
     .container{
