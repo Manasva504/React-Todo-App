@@ -213,6 +213,9 @@ function App() {
             </li>
           ))}
         </ul>
+        <footer className="footer">
+  © {new Date().getFullYear()} Productivity Hub. Built by Manasva.
+</footer>
       </div>
     </div>
   );
